@@ -1,0 +1,83 @@
+/* All sizes   */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Hind Madurai", sans-serif; background: #f5fff6; color: #111; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+
+/* Navbar: 1920 x 100 */
+.navbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; min-height: 100px; padding: 12px 60px; background: #fff; box-shadow: 0 1px 50px rgba(181,181,181,.25); }
+.brand { display: flex; align-items: center; gap: 10px; color: #006747; font-size: 24px; line-height: 1; }
+.brand img { width: 50px; height: 50px; }
+
+/* Counters: 397 x 52, gap 20 */
+.stats { display: flex; gap: 20px; font: 900 16px/24px Inter, sans-serif; }
+.pill { display: flex; justify-content: center; align-items: center; gap: 10px; height: 52px; border-radius: 50px; background: rgba(65,255,107,.1); white-space: nowrap; }
+.hearts { min-width: 123px; }
+.coins { min-width: 106px; }
+.copies { min-width: 127px; gap: 0; background: #00a63e; color: #fff; font-weight: 600; }
+.heart-img { width: 30px; height: 30px; }
+.coin-img { width: 24px; height: 24px; }
+
+/* Hero: 1920 x 239 aitah hero section  aitah use kore hero section clear kora lagbe  */
+.hero { display: flex; flex-direction: column; align-items: center; gap: 11px; min-height: 239px; padding: 21px 60px; text-align: center; color: #fff; background: linear-gradient(90deg, #013223, #006747, #013223); }
+.hero img { width: 92px; height: 92px; }
+.hero h1 { font-size: 40px; font-weight: 600; line-height: 55px; }
+.hero p { font-size: 20px; font-weight: 600; line-height: 28px; }
+
+/* cards  section aitah  jani nah sob thik aseh ki nah kisu kisu google use kora lagse */
+.container { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 30px; max-width: 1920px; margin: 0 auto; padding: 48px 60px 86px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(360px, auto); gap: 30px; }
+.card, .history { background: #fff; border-radius: 12px; box-shadow: 0 2px 3px rgba(0,0,0,.15); }
+.card { display: flex; flex-direction: column; gap: 16px; padding: 32px; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.icon { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 16px; background: #ffe3e2; }
+.icon.blue { background: #dbeafe; }
+.icon img { width: 32px; height: 32px; }
+.heart-btn { display: flex; color: #5c5c5c; }
+.title { margin-bottom: 8px; }
+.name { font-size: 24px; font-weight: 700; line-height: 32px; }
+.name-en { margin-top: 2px; font: 400 18px/21px Roboto, sans-serif; color: #5c5c5c; }
+.number { margin-bottom: 2px; font: 700 32px/38px Roboto, sans-serif; }
+.badge { display: inline-block; padding: 6px 16px; border-radius: 9999px; background: #f2f2f2; color: #5c5c5c; font-size: 18px; line-height: 25px; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; }
+.actions button { display: flex; justify-content: center; align-items: center; gap: 6px; height: 40px; border-radius: 8px; border: 1px solid #d4d6d5; font-family: Inter, sans-serif; font-size: 14px; }
+.actions .call-btn { background: #00a63e; border-color: #00a63e; color: #fff; }
+
+/* aitah  hocceh Call history: 400 x 1140 */
+.history { display: flex; flex-direction: column; gap: 16px; padding: 24px; height: 100%; max-height: 1140px; }
+.history-head { display: flex; justify-content: space-between; align-items: center; }
+.history-head h2 { display: flex; align-items: center; gap: 8px; font: 500 20px/28px Roboto, sans-serif; }
+#clear-btn { width: 114px; height: 52px; border-radius: 50px; background: #00a63e; color: #fff; font: 600 16px Inter, sans-serif; }
+#history-list { display: flex; flex-direction: column; gap: 8px; flex: 1; min-height: 0; overflow-y: auto; list-style: none; }
+#history-list li { display: flex; flex-shrink: 0; justify-content: space-between; align-items: center; gap: 16px; padding: 16px; border-radius: 8px; background: #fafafa; font-size: 18px; line-height: 25px; }
+#history-list strong { display: block; margin-bottom: 4px; font-weight: 400; }
+#history-list small { display: block; font-size: 18px; color: #5c5c5c; }
+#history-list time { white-space: nowrap; }
+
+/* Laptop screens bah onno onno screen er jonno auto kaj korbeh kisu tah nanan web theke niye assi then modify koresi ar aitao bole dilam  */
+@media (max-width: 1600px) {
+  .navbar { padding-inline: 24px; }
+  .container { grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; padding-inline: 24px; }
+  .cards { gap: 20px; }
+  .card { padding: 20px; }
+  .name { font-size: 20px; line-height: 28px; }
+  .name-en { font-size: 16px; }
+  #history-list li, #history-list small { font-size: 16px; }
+}
+/* Aitah  Tablet  er jonno use kora hobeh */
+@media (max-width: 1100px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Mobile  aitah mobile er jonno mainly but ami jani nah ki  kaj korbeh ki nah ami mobile e dekhi nai kisu tah modify kora lagse */
+@media (max-width: 750px) {
+  .container { grid-template-columns: minmax(0, 1fr); padding: 24px 16px; }
+  .history { height: auto; max-height: 600px; }
+  .navbar, .hero { padding-inline: 16px; }
+  .hero h1 { font-size: 28px; line-height: 38px; }
+  .hero p { font-size: 16px; line-height: 24px; }
+}
+@media (max-width: 520px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .stats { gap: 8px; }
+  .pill { height: 44px; }
+  .hearts, .coins, .copies { min-width: 0; padding: 0 14px; }
+}
